@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>أليكس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="avatar">A</div>
+      <div>
+        <h1>أليكس</h1>
+        <span id="status">جاهز بدون إنترنت ⚡</span>
+      </div>
+      <button id="clearBtn" title="مسح المحادثة">🗑️</button>
+    </header>
+
+    <main id="chatBox">
+      <div class="msg bot">أهلاً بيك! أنا أليكس، مساعدك الذكي. عايز أساعدك في شنو؟</div>
+    </main>
+
+    <div class="controls">
+      <button id="micBtn" title="كلام">🎤</button>
+      <input type="text" id="userInput" placeholder="اكتب رسالتك هنا..." autocomplete="off">
+      <button id="sendBtn">إرسال</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
